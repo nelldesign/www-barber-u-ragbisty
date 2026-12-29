@@ -5,10 +5,18 @@
 ## Základní informace
 
 - Adresa: Lešetín IV 777, 760 01 Zlín
-- Telefon: +420 702 155 123
-- E-mail: barberuragbisty@gmail.com
+- Telefon: [+420 702 155 123](tel:+420702155123)
+- E-mail: [barberuragbisty@gmail.com](mailto:barberuragbisty@gmail.com)
 - Pracovní doba: Po–Pá 8.00–17.00, So a Ne po dohodě
 - Objednání: zatím telefonicky, online rezervaci připravujeme
+
+## Stránky webu
+
+- [Úvod](https://barberuragbisty.cz/#uvod): kdo stříhá a kdy otevíráme
+- [Ceník a rezervace](https://barberuragbisty.cz/#objednat): ceny a objednání
+- [Jakub](https://barberuragbisty.cz/#jakub): barber a hráč Rugby Clubu Zlín
+- [Dárkový poukaz](https://barberuragbisty.cz/#poukaz): objednávka e-mailem nebo telefonem
+- [Kontakt](https://barberuragbisty.cz/#kontakt): adresa, telefon, e-mail, pracovní doba
 
 ## Ceník
 
@@ -17,8 +25,3 @@
 - Střih a vousy (60 min): 700 Kč
 - Dětský střih (30 min): 400 Kč
 - Studentský střih (30 min): 350 Kč
-
-## Další
-
-- Dárkové poukazy: objednávka e-mailem nebo telefonem
-- Web: https://barberuragbisty.cz/
