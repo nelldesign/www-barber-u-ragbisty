@@ -62,7 +62,7 @@ figcaption{padding-top:20px;max-width:30em}
 .pol{position:relative;overflow:hidden;padding:28px 12px 22px;background:linear-gradient(160deg,#2f3231,#0b0c0c 38%,#000);box-shadow:inset 0 1px 0 #ffffff50,inset 0 -30px 60px #000a,0 14px 36px #000b;border:1px solid #ffffff1a}
 .pol::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 38%,#ffffff12 48%,transparent 58%);pointer-events:none}
 .pol output{display:block;font:800 clamp(3.4rem,9vw,6.6rem)/1 var(--x);color:#f4f4f0;font-variant-numeric:tabular-nums;text-shadow:0 0 30px #ffffff22}
-.pol span{display:block;margin-top:.5em;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.9rem;color:var(--kuze)}
+.pol span{display:block;margin-top:.5em;font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:.9rem;color:#e3b98f}
 @media(max-width:600px){.tab{grid-template-columns:1fr}}
 
 .insta{position:relative;overflow:hidden;background:#050606 url(assets/beton.jpg);color:var(--krida);padding-block:clamp(72px,9vw,130px)}
